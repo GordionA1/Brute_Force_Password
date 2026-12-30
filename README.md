@@ -1,0 +1,1 @@
+Yang digunakan hanya Nomor 1-3, tidak menggunakan nomor 4 dan 5 karena prosesnya terlalu lama
